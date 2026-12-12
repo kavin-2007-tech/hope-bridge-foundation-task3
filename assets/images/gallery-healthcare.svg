@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="CareWheels Mobile Healthcare Clinic Illustration">
+  <defs>
+    <linearGradient id="hcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#E0F0FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#hcBg)"/>
+  <!-- Ground -->
+  <rect x="0" y="455" width="800" height="145" fill="#D1FAE5"/>
+  <!-- Medical Tent / Clinic Canopy -->
+  <path d="M120 220 L400 120 L680 220 Z" fill="#0F4C81"/>
+  <rect x="145" y="220" width="510" height="235" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <!-- Green Cross Emblem -->
+  <circle cx="400" cy="175" r="34" fill="#FFFFFF"/>
+  <rect x="392" y="153" width="16" height="44" rx="4" fill="#10B981"/>
+  <rect x="378" y="167" width="44" height="16" rx="4" fill="#10B981"/>
+  <!-- Mobile Clinic Van -->
+  <rect x="210" y="295" width="320" height="135" rx="18" fill="#1D6FB8"/>
+  <path d="M530 325 L615 325 L645 375 L645 430 L530 430 Z" fill="#0F4C81"/>
+  <polygon points="545,338 605,338 628,376 545,376" fill="#E0F0FF"/>
+  <!-- Van Stripe & Heartbeat -->
+  <rect x="210" y="370" width="320" height="14" fill="#10B981"/>
+  <polyline points="260,340 295,340 310,315 328,358 345,328 360,340 410,340" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Wheels -->
+  <circle cx="290" cy="435" r="34" fill="#0A2540"/>
+  <circle cx="290" cy="435" r="15" fill="#E2E8F0"/>
+  <circle cx="575" cy="435" r="34" fill="#0A2540"/>
+  <circle cx="575" cy="435" r="15" fill="#E2E8F0"/>
+  <!-- Medical Kit -->
+  <rect x="120" y="385" width="70" height="52" rx="8" fill="#10B981"/>
+  <rect x="142" y="372" width="26" height="14" rx="4" fill="none" stroke="#047857" stroke-width="4"/>
+  <rect x="151" y="397" width="8" height="28" rx="2" fill="#FFFFFF"/>
+  <rect x="141" y="407" width="28" height="8" rx="2" fill="#FFFFFF"/>
+</svg>

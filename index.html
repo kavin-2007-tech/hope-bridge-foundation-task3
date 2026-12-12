@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HopeBridge Foundation is a non-profit organization dedicated to empowering communities through education, healthcare, food distribution, and environmental sustainability." />
+  <meta name="theme-color" content="#0F4C81" />
+  <title>HopeBridge Foundation | Empowering Communities, Building Futures</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Custom Favicon (SVG Data URI) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230F4C81'/%3E%3Cstop offset='100%25' stop-color='%2310B981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M16 40c6-12 26-12 32 0' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='22' r='6' fill='%23fff'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip to Content for Accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="HopeBridge Foundation Home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="10" fill="url(#brandGrad)" />
+            <path d="M9 26C13.5 17 26.5 17 31 26" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+            <path d="M13 29H27" stroke="#A7F3D0" stroke-width="2.5" stroke-linecap="round" />
+            <circle cx="20" cy="14" r="3.5" fill="#FFFFFF" />
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0F4C81" />
+                <stop offset="1" stop-color="#10B981" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">HopeBridge</span>
+          <span class="brand-sub">Foundation</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#services" class="nav-link">Our Services</a></li>
+          <li><a href="#projects" class="nav-link">Our Projects</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="#donate" class="btn btn-primary nav-cta">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          Donate
+        </a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+        <li><a href="#services" class="mobile-nav-link">Our Services</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Our Projects</a></li>
+        <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact Us</a></li>
+        <li><a href="#donate" class="btn btn-primary mobile-donate-btn">Donate Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <img src="assets/images/hero-community.jpg" alt="HopeBridge Foundation volunteers supporting children and planting trees in a community center" loading="eager" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge reveal">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Bridging Hope &amp; Opportunity Since 2016
+        </div>
+        <h1 class="hero-title reveal">
+          Empowering Communities,<br />
+          <span class="text-gradient-light">Building Brighter Futures</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          Welcome to <strong>HopeBridge Foundation</strong>. Together with local volunteers, educators, and healthcare professionals, we deliver sustainable education, medical care, nutrition, and environmental stewardship to underserved families.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#donate" class="btn btn-accent btn-lg">
+            Support Our Mission
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#projects" class="btn btn-outline-light btn-lg">Explore Our Projects</a>
+        </div>
+      </div>
+
+      <!-- Impact Metrics Strip -->
+      <div class="hero-stats-wrapper">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-number" data-target="25000" data-suffix="+">0</div>
+              <div class="stat-label">Lives Impacted</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="140" data-suffix="+">0</div>
+              <div class="stat-label">Community Projects</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="48" data-suffix="">0</div>
+              <div class="stat-label">Partner Schools &amp; Clinics</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="18500" data-suffix="+">0</div>
+              <div class="stat-label">Trees Planted</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT US SECTION -->
+    <section id="about" class="section section-light">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="about-img-frame">
+              <img src="assets/images/about-volunteers.jpg" alt="HopeBridge volunteers organizing school supplies and community kits" loading="lazy" />
+            </div>
+            <div class="about-floating-card">
+              <div class="floating-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+              </div>
+              <div>
+                <strong>88% Direct Aid</strong>
+                <span>Verified Annual Transparency</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <span class="section-eyebrow">About Us</span>
+            <h2 class="section-title">Compassion in Action, Driven by Community</h2>
+            <p class="section-lead">
+              Founded in 2016, HopeBridge Foundation is a non-profit organization committed to breaking cycles of poverty through grassroots partnerships and measurable, long-term impact.
+            </p>
+            <p class="body-text">
+              We believe lasting change happens when communities are equipped with the tools to thrive independently. From neighborhood classrooms and mobile clinics to zero-hunger kitchens and reforestation drives, every initiative is co-designed with the people we serve.
+            </p>
+
+            <div class="mv-grid">
+              <div class="mv-card">
+                <div class="mv-icon mv-icon-blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <circle cx="12" cy="12" r="6"></circle>
+                    <circle cx="12" cy="12" r="2"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Our Mission</h3>
+                  <p>To bridge critical gaps in education, healthcare, nutrition, and environmental resilience so every family can live with dignity and opportunity.</p>
+                </div>
+              </div>
+
+              <div class="mv-card">
+                <div class="mv-icon mv-icon-green" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Our Vision</h3>
+                  <p>A thriving, equitable world where thriving local ecosystems and empowered communities create self-sustaining futures for generations.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="values-row">
+              <span class="value-pill">Transparency</span>
+              <span class="value-pill">Sustainability</span>
+              <span class="value-pill">Inclusivity</span>
+              <span class="value-pill">Accountability</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OUR SERVICES SECTION -->
+    <section id="services" class="section section-muted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Our Services</span>
+          <h2 class="section-title">Four Pillars of Sustainable Impact</h2>
+          <p class="section-subtitle">
+            Our programs address interconnected community needs—combining immediate relief with long-term capacity building.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1: Education -->
+          <article class="service-card reveal">
+            <div class="service-icon service-icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </div>
+            <h3>Education</h3>
+            <p>Expanding access to quality learning through neighborhood study hubs, digital literacy labs, and youth scholarships.</p>
+            <ul class="service-list">
+              <li>After-school STEM &amp; reading workshops</li>
+              <li>Annual school supply &amp; uniform kits</li>
+              <li>Vocational training for young adults</li>
+            </ul>
+            <a href="#projects" class="service-link" data-filter-jump="education">
+              See Education Projects
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service 2: Healthcare -->
+          <article class="service-card reveal">
+            <div class="service-icon service-icon-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <h3>Healthcare</h3>
+            <p>Bringing essential primary care, preventive screenings, and maternal wellness directly to underserved neighborhoods.</p>
+            <ul class="service-list">
+              <li>Mobile medical &amp; dental outreach camps</li>
+              <li>Maternal, infant &amp; vaccination clinics</li>
+              <li>Clean water &amp; hygiene awareness</li>
+            </ul>
+            <a href="#projects" class="service-link" data-filter-jump="healthcare">
+              See Healthcare Projects
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service 3: Food Distribution -->
+          <article class="service-card reveal">
+            <div class="service-icon service-icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                <line x1="6" y1="1" x2="6" y2="4"></line>
+                <line x1="10" y1="1" x2="10" y2="4"></line>
+                <line x1="14" y1="1" x2="14" y2="4"></line>
+              </svg>
+            </div>
+            <h3>Food Distribution</h3>
+            <p>Fighting hunger with dignified community food banks, nutritious school meals, and emergency family ration packs.</p>
+            <ul class="service-list">
+              <li>Weekly fresh produce &amp; grain drives</li>
+              <li>Daily mid-day nutrition for students</li>
+              <li>Community kitchen garden training</li>
+            </ul>
+            <a href="#projects" class="service-link" data-filter-jump="food">
+              See Nutrition Projects
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service 4: Environmental Support -->
+          <article class="service-card reveal">
+            <div class="service-icon service-icon-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </div>
+            <h3>Environmental Support</h3>
+            <p>Restoring green cover and building climate-resilient neighborhoods through reforestation and clean energy initiatives.</p>
+            <ul class="service-list">
+              <li>Native tree planting &amp; urban parks</li>
+              <li>Community recycling &amp; zero-waste drives</li>
+              <li>Solar lighting for rural study centers</li>
+            </ul>
+            <a href="#projects" class="service-link" data-filter-jump="environment">
+              See Green Projects
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR PROJECTS SECTION -->
+    <section id="projects" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Our Projects</span>
+          <h2 class="section-title">Community Development in Motion</h2>
+          <p class="section-subtitle">
+            Explore active and completed initiatives making measurable differences across partner communities.
+          </p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button class="filter-btn" data-filter="education" role="tab" aria-selected="false">Education</button>
+          <button class="filter-btn" data-filter="healthcare" role="tab" aria-selected="false">Healthcare</button>
+          <button class="filter-btn" data-filter="food" role="tab" aria-selected="false">Food &amp; Nutrition</button>
+          <button class="filter-btn" data-filter="environment" role="tab" aria-selected="false">Environment</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="education">
+            <div class="project-media">
+              <img src="assets/images/gallery-education.svg" alt="Children learning in BrightMinds Community Classroom" loading="lazy" />
+              <span class="project-badge badge-blue">Education</span>
+              <span class="project-status status-active">Active</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Riverside District</span>
+                <span>1,200+ Students</span>
+              </div>
+              <h3>BrightMinds Learning Hubs</h3>
+              <p>Establishing 12 solar-powered after-school digital classrooms equipped with tablets, libraries, and volunteer mentors.</p>
+              <div class="progress-wrap">
+                <div class="progress-label">
+                  <span>Milestone Progress</span>
+                  <strong>84%</strong>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="width: 84%;"></div>
+                </div>
+              </div>
+              <button class="btn btn-outline-primary btn-sm project-detail-btn" data-project="brightminds">View Project Details</button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="healthcare">
+            <div class="project-media">
+              <img src="assets/images/gallery-healthcare.svg" alt="Doctor consulting with a family at Mobile Health Outreach Camp" loading="lazy" />
+              <span class="project-badge badge-green">Healthcare</span>
+              <span class="project-status status-active">Active</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>GreenValley &amp; Rural Wards</span>
+                <span>4,500+ Patients</span>
+              </div>
+              <h3>CareWheels Mobile Clinics</h3>
+              <p>Deploying equipped medical vans twice weekly to deliver free diagnostics, maternal checkups, and essential medicines.</p>
+              <div class="progress-wrap">
+                <div class="progress-label">
+                  <span>Milestone Progress</span>
+                  <strong>91%</strong>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="91" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill progress-fill-green" style="width: 91%;"></div>
+                </div>
+              </div>
+              <button class="btn btn-outline-primary btn-sm project-detail-btn" data-project="carewheels">View Project Details</button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="food">
+            <div class="project-media">
+              <img src="assets/images/gallery-food.svg" alt="Volunteers distributing fresh produce boxes at Zero-Hunger Pantry" loading="lazy" />
+              <span class="project-badge badge-blue">Food &amp; Nutrition</span>
+              <span class="project-status status-active">Active</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Eastside Communities</span>
+                <span>3,200+ Families</span>
+              </div>
+              <h3>NourishHope Food Network</h3>
+              <p>Partnering with local farmers to distribute fresh produce, fortified grains, and hot school lunches every week.</p>
+              <div class="progress-wrap">
+                <div class="progress-label">
+                  <span>Milestone Progress</span>
+                  <strong>76%</strong>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="width: 76%;"></div>
+                </div>
+              </div>
+              <button class="btn btn-outline-primary btn-sm project-detail-btn" data-project="nourishhope">View Project Details</button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="environment">
+            <div class="project-media">
+              <img src="assets/images/gallery-environment.jpg" alt="Youth volunteers planting saplings in Urban Canopy Initiative" loading="lazy" />
+              <span class="project-badge badge-green">Environment</span>
+              <span class="project-status status-completed">Phase 1 Complete</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Metro Green Belt</span>
+                <span>18,500+ Trees</span>
+              </div>
+              <h3>GreenCanopy Reforestation</h3>
+              <p>Mobilizing youth eco-clubs to plant native shade trees, restore urban watersheds, and install rainwater harvesting.</p>
+              <div class="progress-wrap">
+                <div class="progress-label">
+                  <span>Milestone Progress</span>
+                  <strong>100%</strong>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill progress-fill-green" style="width: 100%;"></div>
+                </div>
+              </div>
+              <button class="btn btn-outline-primary btn-sm project-detail-btn" data-project="greencanopy">View Project Details</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. GALLERY SECTION -->
+    <section id="gallery" class="section section-muted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Gallery</span>
+          <h2 class="section-title">Moments of Hope &amp; Impact</h2>
+          <p class="section-subtitle">
+            A glimpse into our field activities, volunteer drives, and the resilient communities we serve every day.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item-wide reveal" tabindex="0" data-index="0" data-caption="Community Learning &amp; Tree Planting Day at Riverside Hub">
+            <img src="assets/images/hero-community.jpg" alt="Volunteers and children at an outdoor community learning center" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Community</span>
+              <p>Community Learning &amp; Tree Planting Day</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" tabindex="0" data-index="1" data-caption="Interactive STEM &amp; Literacy Session at BrightMinds Hub">
+            <img src="assets/images/gallery-education.svg" alt="Children raising hands in a bright community classroom" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Education</span>
+              <p>Interactive STEM &amp; Literacy Session</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" tabindex="0" data-index="2" data-caption="Free Preventive Checkups at CareWheels Mobile Clinic">
+            <img src="assets/images/gallery-healthcare.svg" alt="Doctor speaking with a family at an outdoor mobile health camp" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Healthcare</span>
+              <p>CareWheels Mobile Health Outreach</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" tabindex="0" data-index="3" data-caption="Weekly Fresh Produce &amp; Nutrition Drive for Families">
+            <img src="assets/images/gallery-food.svg" alt="Volunteers distributing fresh vegetables and nutrition kits" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Food Relief</span>
+              <p>Weekly Fresh Produce Distribution</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" tabindex="0" data-index="4" data-caption="Youth Eco-Volunteers Planting Native Saplings">
+            <img src="assets/images/gallery-environment.jpg" alt="Volunteers planting young green trees in a sunlit park" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Environment</span>
+              <p>GreenCanopy Sapling Plantation</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" tabindex="0" data-index="5" data-caption="Volunteers Preparing School Supply Kits for Back-to-School">
+            <img src="assets/images/about-volunteers.jpg" alt="Volunteers organizing notebooks and tote bags" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <span class="gallery-tag">Volunteering</span>
+              <p>Back-to-School Supply Packing Drive</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. DONATE SECTION (Informational & Pledge - No Paid Payment Gateway) -->
+    <section id="donate" class="section section-donate">
+      <div class="container">
+        <div class="section-header section-header-light reveal">
+          <span class="section-eyebrow eyebrow-light">Support Our Cause</span>
+          <h2 class="section-title">Every Contribution Bridges a Future</h2>
+          <p class="section-subtitle">
+            HopeBridge Foundation operates with full financial transparency. Choose an impact tier below to pledge your support or use our direct bank/check channels—zero payment gateway fees.
+          </p>
+        </div>
+
+        <div class="donate-grid">
+          <!-- Left: Interactive Impact Tier Selector & Pledge Form -->
+          <div class="donate-card reveal">
+            <h3>Select Your Impact Tier</h3>
+            <p class="donate-note">See what your contribution supports, then submit a non-binding pledge for direct transfer instructions.</p>
+
+            <div class="tier-buttons" role="group" aria-label="Donation impact tiers">
+              <button type="button" class="tier-btn" data-amount="25" data-impact="Provides 1 student with a full-year school kit, books, and uniform.">$25</button>
+              <button type="button" class="tier-btn active" data-amount="50" data-impact="Supplies a family of four with 2 weeks of fresh produce and nutrition staples.">$50</button>
+              <button type="button" class="tier-btn" data-amount="100" data-impact="Funds free medical screenings and essential medicines for 15 patients.">$100</button>
+              <button type="button" class="tier-btn" data-amount="250" data-impact="Plants and nurtures 50 native trees plus solar study lamps for a learning hub.">$250</button>
+            </div>
+
+            <div class="custom-amount-wrap">
+              <label for="customAmount">Or enter a custom amount (USD)</label>
+              <div class="input-prefix-wrap">
+                <span class="input-prefix">$</span>
+                <input type="number" id="customAmount" min="5" step="5" value="50" aria-label="Custom donation amount in USD" />
+              </div>
+            </div>
+
+            <div class="impact-preview" id="impactPreview">
+              <div class="impact-preview-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                </svg>
+              </div>
+              <p id="impactText">Supplies a family of four with 2 weeks of fresh produce and nutrition staples.</p>
+            </div>
+
+            <form id="pledgeForm" class="pledge-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="donorName">Full Name</label>
+                  <input type="text" id="donorName" placeholder="e.g., Maya Lin" required />
+                </div>
+                <div class="form-group">
+                  <label for="donorEmail">Email Address</label>
+                  <input type="email" id="donorEmail" placeholder="maya@example.org" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="donorMethod">Preferred Transfer Method</label>
+                <select id="donorMethod">
+                  <option value="Bank Transfer (ACH / Wire)">Direct Bank Transfer (ACH / Wire)</option>
+                  <option value="Check by Mail">Check by Mail</option>
+                  <option value="In-Kind Supplies">In-Kind Supplies Donation</option>
+                  <option value="Corporate Matching">Corporate Matching Gift</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-accent btn-block">Generate Donation Pledge</button>
+              <div class="form-feedback" id="pledgeFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Right: Direct Donation Information -->
+          <div class="donate-info-stack reveal">
+            <div class="info-panel">
+              <h3>Direct Bank &amp; Wire Transfer</h3>
+              <p class="info-panel-sub">100% of direct transfers go straight to HopeBridge programs with zero third-party gateway deductions.</p>
+
+              <div class="detail-list">
+                <div class="detail-row">
+                  <div>
+                    <span class="detail-label">Account Name</span>
+                    <strong class="detail-val">HopeBridge Foundation</strong>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy="HopeBridge Foundation" aria-label="Copy Account Name">Copy</button>
+                </div>
+                <div class="detail-row">
+                  <div>
+                    <span class="detail-label">Bank Name</span>
+                    <strong class="detail-val">Civic Trust Community Bank</strong>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy="Civic Trust Community Bank" aria-label="Copy Bank Name">Copy</button>
+                </div>
+                <div class="detail-row">
+                  <div>
+                    <span class="detail-label">Account Number</span>
+                    <strong class="detail-val">0048-7291-5530</strong>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy="0048-7291-5530" aria-label="Copy Account Number">Copy</button>
+                </div>
+                <div class="detail-row">
+                  <div>
+                    <span class="detail-label">Routing / SWIFT</span>
+                    <strong class="detail-val">CTCBUS33XXX</strong>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy="CTCBUS33XXX" aria-label="Copy SWIFT Code">Copy</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-panel">
+              <h3>Other Ways to Give</h3>
+              <ul class="other-give-list">
+                <li>
+                  <strong>By Mail / Check:</strong> Payable to <em>HopeBridge Foundation</em>, 420 Harborview Ave, Suite 300, Portland, OR 97201.
+                </li>
+                <li>
+                  <strong>In-Kind Donations:</strong> New school supplies, non-perishable food, and medical kits are accepted Mon–Sat at our community hub.
+                </li>
+                <li>
+                  <strong>Tax Exemption:</strong> Registered non-profit (Tax ID: 84-2910472). Official receipts are emailed for all verified contributions.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT US SECTION -->
+    <section id="contact" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact Us</span>
+          <h2 class="section-title">Get in Touch With Our Team</h2>
+          <p class="section-subtitle">
+            Interested in volunteering, partnering on a community project, or learning more about our programs? We would love to hear from you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3>Headquarters</h3>
+                <p>420 Harborview Avenue, Suite 300<br />Portland, OR 97201</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Phone</h3>
+                <p><a href="tel:+15035550194">+1 (503) 555-0194</a><br />Mon – Sat, 9:00 AM – 6:00 PM</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Email</h3>
+                <p><a href="mailto:hello@hopebridge.org">hello@hopebridge.org</a><br /><a href="mailto:volunteer@hopebridge.org">volunteer@hopebridge.org</a></p>
+              </div>
+            </div>
+
+            <div class="volunteer-banner">
+              <h4>Want to Volunteer?</h4>
+              <p>Join 650+ active volunteers supporting weekend education hubs, food drives, and green initiatives.</p>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrap reveal">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName">Your Name <span class="req">*</span></label>
+                  <input type="text" id="contactName" placeholder="Full Name" required />
+                </div>
+                <div class="form-group">
+                  <label for="contactEmail">Email Address <span class="req">*</span></label>
+                  <input type="email" id="contactEmail" placeholder="you@example.com" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactPhone">Phone Number (Optional)</label>
+                  <input type="tel" id="contactPhone" placeholder="+1 (555) 000-0000" />
+                </div>
+                <div class="form-group">
+                  <label for="contactTopic">Topic</label>
+                  <select id="contactTopic">
+                    <option value="General Inquiry">General Inquiry</option>
+                    <option value="Volunteer Opportunities">Volunteer Opportunities</option>
+                    <option value="Corporate Partnership">Corporate Partnership</option>
+                    <option value="Donation & Receipts">Donation &amp; Receipts</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Message <span class="req">*</span></label>
+                <textarea id="contactMessage" rows="5" placeholder="Tell us how you would like to connect or get involved..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Send Message
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <div class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand brand-footer">
+            <span class="brand-logo" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="40" height="40" rx="10" fill="url(#footerGrad)" />
+                <path d="M9 26C13.5 17 26.5 17 31 26" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+                <path d="M13 29H27" stroke="#A7F3D0" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="20" cy="14" r="3.5" fill="#FFFFFF" />
+                <defs>
+                  <linearGradient id="footerGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#0F4C81" />
+                    <stop offset="1" stop-color="#10B981" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">HopeBridge</span>
+              <span class="brand-sub">Foundation</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Empowering underserved communities through sustainable education, accessible healthcare, food security, and environmental stewardship.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="#contact" aria-label="Follow on Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#contact" aria-label="Follow on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#contact" aria-label="Follow on LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#projects">Our Projects</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#donate">Donate</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Our Focus</h4>
+          <ul>
+            <li><a href="#services">Youth Education</a></li>
+            <li><a href="#services">Mobile Healthcare</a></li>
+            <li><a href="#services">Food Distribution</a></li>
+            <li><a href="#services">Reforestation</a></li>
+            <li><a href="#donate">Transparency Report</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Receive quarterly impact stories and volunteer drive invitations.</p>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <input type="email" id="newsletterEmail" placeholder="Enter your email" aria-label="Email for newsletter" required />
+            <button type="submit" class="btn btn-accent">Subscribe</button>
+          </form>
+          <div class="form-feedback" id="newsletterFeedback" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> HopeBridge Foundation. All rights reserved. Non-Profit Registration #84-2910472.</p>
+        <p>Built with care for community impact.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
